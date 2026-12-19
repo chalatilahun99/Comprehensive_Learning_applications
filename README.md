@@ -37,15 +37,15 @@ Many students in Ethiopia prepare for the ESSLCE, the IELTS and scholarship test
 ## Project files
 
 ```
-index.html   page structure
-style.css    design and layout
-script.js    all app logic and content
+com.html   page structure
+com.css    design and layout
+com.js    all app logic and content
 ```
 
 ## Run it on your computer
 
 1. Download the three files into one folder.
-2. Open `index.html` in a browser, or use the **Live Server** extension in VS Code.
+2. Open `com.html` in a browser, or use the **Live Server** extension in VS Code.
 
 ## Notes and limits
 
